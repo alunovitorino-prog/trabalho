@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Coleta de Dados para Microempresários</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Conecte-se com Microempresas</h1>
+        <form id="dataForm" action="submit.php" method="POST">
+            <label for="name">Nome completo:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">E-mail (preferencialmente Gmail):</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Número de telefone (com DDD):</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="interest">Qual produto ou serviço você tem mais interesse?</label>
+            <input type="text" id="interest" name="interest" required>
+
+            <label for="difficulty">Qual sua maior dificuldade hoje nesse tema?</label>
+            <input type="text" id="difficulty" name="difficulty" required>
+
+            <label for="newsletter">Você gostaria de receber novidades e promoções?</label>
+            <select id="newsletter" name="newsletter">
+                <option value="sim">Sim</option>
+                <option value="não">Não</option>
+            </select>
+
+            <button type="submit">Quero me conectar com uma microempresa!</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
